@@ -1,0 +1,26 @@
+﻿ID,Zone,Device,Proposed Placement,Proposed Protocol,Proposed Route,Prototype Representation
+L01,Living room,Living room lamp,Beside the sofa,Zigbee,"Zigbee mesh to H03, then USB to H01",Browser simulation
+L02,Living room,Thermostat,Interior wall,Local IP,Local Wi-Fi via H02 to H01,Browser simulation
+L03,Living room,Motorized blinds,Front window,Zigbee,"Zigbee mesh to H03, then USB to H01",Browser simulation
+L04,Living room,Smart speaker,Shelf,Local IP,Local Wi-Fi via H02 to H01,Browser simulation
+L05,Living room,Smart TV,Media wall,Local IP,Local Wi-Fi via H02 to H01,Browser simulation
+K01,Kitchen,Kitchen lights,Ceiling above work area,Zigbee,"Zigbee mesh to H03, then USB to H01",Browser simulation
+K02,Kitchen,Coffee maker outlet,Coffee station,Zigbee,"Zigbee mesh to H03, then USB to H01",Browser simulation
+B01,Bedroom,Bedroom fan,Ceiling,Local IP,Local Wi-Fi via H02 to H01,Browser simulation
+B02,Bedroom,Bedside lamp,Bedside table,Zigbee,"Zigbee mesh to H03, then USB to H01",Browser simulation
+B03,Bedroom,Air purifier,Near clear wall outlet,Local IP,Local Wi-Fi via H02 to H01,Browser simulation
+U01,Utility room,Robot vacuum,Dock in clear floor area,Local IP,Local Wi-Fi via H02 to H01,Browser simulation
+U02,Utility room,Leak sensor,Floor near water supply,Zigbee,"Zigbee mesh to H03, then USB to H01",Browser simulation
+H01,Utility room,Local hub,Ventilated cabinet,Ethernet,Ethernet to H02,Proposed infrastructure
+H02,Utility room,Router and PoE switch,Ventilated cabinet,Ethernet,"LAN between hub, IP devices, cameras and reviewer device",Proposed infrastructure
+H03,Utility room,Zigbee coordinator,USB extension near hub,USB,USB to H01,Proposed infrastructure
+S01,Entry and hall,Smart lock and door contact,Front door and frame,Zigbee,"Zigbee mesh to H03, then USB to H01",Browser simulation
+S02,Entry and hall,Alarm siren,Hallway wall,Zigbee,"Zigbee mesh to H03, then USB to H01",Browser simulation
+S03,Entry and hall,Smoke detector,Ceiling per local requirements,Local alarm,Independent alarm; optional compatible status bridge to H01,Browser simulation
+P01,Front porch,Porch light,Beside the front door,Zigbee,"Zigbee mesh to H03, then USB to H01",Browser simulation
+P02,Front porch,Motion sensor,Eave facing the approach,Zigbee,"Zigbee mesh to H03, then USB to H01",Browser simulation
+P03,Front porch,Front porch camera,Eave overlooking the porch,PoE Ethernet,Ethernet to H02; local camera service on H01,Browser simulation
+P04,Front porch,Doorbell,Beside the front door,Local IP,Local Wi-Fi via H02 to H01,Browser simulation
+G01,Garage and drive,Garage opener and sensor,Opener and garage door,Local IP,Local Wi-Fi via H02 to H01,Browser simulation
+G02,Garage and drive,Driveway camera,Garage wall facing driveway,PoE Ethernet,Ethernet to H02; local camera service on H01,Browser simulation
+Y01,Garden,Garden irrigation,Sheltered near valve controls,Local IP,Local Wi-Fi via H02 to H01,Browser simulation
